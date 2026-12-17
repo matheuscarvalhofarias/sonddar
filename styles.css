@@ -2891,3 +2891,62 @@ h2 em {
     grid-template-columns: 1fr;
   }
 }
+
+/* Ícones de seta em SVG (evita emoji no iOS) */
+.arr {
+  width: 1em;
+  height: 1em;
+  flex: none;
+  vertical-align: -0.12em;
+}
+.button .arr,
+.dark-link .arr,
+.text-link .arr {
+  font-size: 16px;
+}
+.card-arrow .arr {
+  width: 20px;
+  height: 20px;
+}
+
+/* Mobile: ações empilhadas, largura total e centralizadas */
+@media (max-width: 720px) {
+  .hero-actions,
+  .intro-actions,
+  .tech-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+  .hero-actions .button,
+  .intro-actions .button,
+  .tech-actions .button,
+  .about-summary .button,
+  .contact .button {
+    width: 100%;
+    justify-content: center;
+    gap: 12px;
+    min-height: 54px;
+    font-size: 13px;
+  }
+  .hero-actions .text-link,
+  .intro-actions .dark-link,
+  .tech-actions .dark-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 50px;
+    padding: 0 16px;
+    font-size: 13px;
+    text-align: center;
+  }
+  .intro-actions .dark-link,
+  .tech-actions .dark-link {
+    border: 1px solid rgba(12, 26, 38, .3);
+  }
+  .hero-actions .text-link {
+    border: 1px solid rgba(236, 243, 245, .35);
+  }
+}
