@@ -255,3 +255,11 @@ h1 em, h2 em { color: var(--lime); font-style: normal; }
 .about-stamp .brand-logo { width: 92px; height: 42px; background-position: center; z-index: 1; }
 .contact-logo { width: 180px; height: 82px; margin-bottom: 34px; }
 @media (max-width: 640px) { .brand .brand-logo { width: 104px; height: 47px; } .contact-logo { width: 140px; height: 63px; } }
+
+/* Mini mapa real (MapLibre) no hero */
+#mini-map { position: absolute; inset: 0; }
+#mini-map .maplibregl-ctrl-attrib { font-size: 8px; background: rgba(12,26,38,.55); color: rgba(233,241,242,.55); }
+#mini-map .maplibregl-ctrl-attrib a { color: rgba(233,241,242,.7); }
+.signal-map .map-label { z-index: 2; pointer-events: none; text-shadow: 0 1px 6px rgba(0,0,0,.8); }
+.vehicle-pin { width: 14px; height: 14px; border-radius: 50%; background: #2fb3ec; border: 2px solid #e9f1f2; box-shadow: 0 0 0 0 rgba(47,179,236,.55); animation: pin-pulse 2.2s ease-out infinite; }
+@keyframes pin-pulse { 0% { box-shadow: 0 0 0 0 rgba(47,179,236,.55); } 100% { box-shadow: 0 0 0 22px rgba(47,179,236,0); } }
