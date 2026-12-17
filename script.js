@@ -34,17 +34,18 @@
   }
 })();
 
-// Mini mapa do hero: Brasília, rota monitorada (MapLibre + CARTO dark, sem chave)
+// Mini mapa do hero: Brasília, rota monitorada (Mapbox dark)
 (() => {
   const el = document.getElementById('mini-map');
-  if (!el || typeof maplibregl === 'undefined') return;
+  if (!el || typeof mapboxgl === 'undefined') return;
   const route = [
     [-47.9297, -15.7801], [-47.9150, -15.7720], [-47.8980, -15.7760],
     [-47.8825, -15.7620], [-47.8680, -15.7480], [-47.8520, -15.7350]
   ];
-  const map = new maplibregl.Map({
+  mapboxgl.accessToken = 'pk.eyJ1IjoibWF0aGV1c2ZmYXJpYXMtOTgiLCJhIjoiY213NDNtNGJyMDBkODJ5cG1vOXdtbW01eiJ9.OosGL1cctbtPaUzj89vBbw';
+  const map = new mapboxgl.Map({
     container: el,
-    style: 'https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json',
+    style: 'mapbox://styles/mapbox/dark-v11',
     center: [-47.8900, -15.7570],
     zoom: 11.4,
     interactive: false,
@@ -57,7 +58,7 @@
       paint: { 'line-color': '#2fb3ec', 'line-width': 2.5, 'line-dasharray': [0.1, 1.6] } });
     const pin = document.createElement('div');
     pin.className = 'vehicle-pin';
-    new maplibregl.Marker({ element: pin }).setLngLat(route[route.length - 1]).addTo(map);
-    new maplibregl.Marker({ color: '#e9f1f2', scale: 0.55 }).setLngLat(route[0]).addTo(map);
+    new mapboxgl.Marker({ element: pin }).setLngLat(route[route.length - 1]).addTo(map);
+    new mapboxgl.Marker({ color: '#e9f1f2', scale: 0.55 }).setLngLat(route[0]).addTo(map);
   });
 })();
