@@ -1,25 +1,11 @@
 {
   "name": "sonddar",
   "version": "1.0.0",
-  "description": "Site estático e responsivo. O vídeo enviado foi incluído em `assets/hero.mp4` e é usado como fundo em loop, sem áudio, no hero.",
-  "main": "script.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "private": true,
+  "description": "Site institucional estático e responsivo da Sonddar Sat (rastreamento veicular, Brasília/DF).",
+  "homepage": "https://matheuscarvalhofarias.github.io/sonddar/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/matheuscarvalhofarias/sonddar.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/matheuscarvalhofarias/sonddar/issues"
-  },
-  "homepage": "https://github.com/matheuscarvalhofarias/sonddar#readme",
-  "dependencies": {
-    "@iconify-json/line-md": "^1.2.16",
-    "iconify-icon": "^3.0.5"
   }
 }
