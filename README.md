@@ -1,11 +1,41 @@
 # Sonddar Sat — site institucional
 
-Site estático e responsivo. O vídeo enviado foi incluído em `assets/hero.mp4` e é usado como fundo em loop, sem áudio, no hero.
+Site institucional da **Sonddar Sat**, empresa de rastreamento veicular de Brasília/DF: monitoramento em tempo real, bloqueio remoto e recuperação de veículos, com atendimento 24h.
 
-## Visualizar
+**Demo:** https://matheuscarvalhofarias.github.io/sonddar/
 
-Abra `index.html` em um navegador. Para publicar, envie o conteúdo desta pasta para a hospedagem mantendo a estrutura de arquivos. O site não depende de bibliotecas externas.
+![Mockup da plataforma Sonddar](assets/sonddar-mockup.jpg)
+
+## Stack
+
+- HTML, CSS e JavaScript puro (sem framework e sem etapa de build)
+- [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/) para o mini mapa em tema dark
+- Ícones [Iconify](https://iconify.design/) vendorizados em `assets/vendor/` (sem dependência de npm em runtime)
+- Vídeo de hero comprimido (24 MB → 3,2 MB) com `autoplay muted loop playsinline`
+
+## Performance
+
+PageSpeed Insights (18/12/2026), mobile e desktop: **100 em Performance, Acessibilidade, Boas Práticas e SEO** — LCP de 0,9s, CLS 0 e TBT 0ms no mobile.
+
+## Como rodar
+
+Abra o `index.html` em um navegador, ou sirva a pasta com qualquer servidor estático:
+
+```bash
+npx serve .
+```
+
+## Estrutura
+
+```
+index.html      página única (hero, soluções, recursos, plataforma, sobre, contato)
+styles.css      estilos
+script.js       interações e mini mapa Mapbox
+assets/         imagens, vídeo do hero e ícones vendorizados
+robots.txt      SEO
+sitemap.xml     SEO
+```
 
 ## Contatos e links
 
-Os links para WhatsApp, área do cliente e endereço foram preenchidos com os dados disponíveis no site atual da Sonddar Sat. Confira esses dados antes de publicar.
+Os links de WhatsApp, área do cliente e endereço usam os dados públicos da Sonddar Sat. Confira esses dados antes de publicar em produção.
